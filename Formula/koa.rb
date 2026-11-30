@@ -1,9 +1,9 @@
 class Koa < Formula
   desc "Agent harness for ko"
   homepage "https://github.com/andreypopp/kido"
-  url "https://github.com/andreypopp/kido/releases/download/koa/0.3.9/koa-0.3.9.tar.gz"
-  sha256 "31e96726d12b6e5ece4f89ed7a4e985a1d607a3152f45baaba651b78f25da7a0"
-  version "0.3.9"
+  url "https://github.com/andreypopp/kido/releases/download/koa/0.3.10/koa-0.3.10.tar.gz"
+  sha256 "65a79b1e9a94bb0affdff9ee04d48edcb10a13b1d15bdf9bef0bb417e5b36093"
+  version "0.3.10"
   depends_on "node"
   depends_on "andreypopp/tap/pi-coding-agent"
 
