@@ -1,6 +1,6 @@
 cask "kido-app" do
-  version "0.37.2"
-  sha256 "1292e0ce9913297a1ef939a7e065184b1aa9a3e813911909389550c4cc01d334"
+  version "0.38.0"
+  sha256 "715317df40913150642ba84fe3ff83425f8f148c4b6cf5e500dbce568149f484"
   url "https://github.com/andreypopp/kido/releases/download/kido-app%2F#{version}/Kido-#{version}.zip"
   name "Kido"
   desc "Native macOS client for the ko agent terminal server"
