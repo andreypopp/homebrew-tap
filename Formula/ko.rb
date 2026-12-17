@@ -2,8 +2,8 @@ class Ko < Formula
   desc "Terminal multiplexer CLI and server"
   homepage "https://github.com/andreypopp/kido"
   url "https://github.com/andreypopp/kido.git",
-      revision: "587710d089b257fa55c0fe23d8398c780bce3cac"
-  version "0.7.6"
+      revision: "0b1f5bfee00aedf1a73cc40f81e5e5ecd33aa13f"
+  version "0.7.7"
   head "https://github.com/andreypopp/kido.git", branch: "main"
   depends_on "rustup" => :build
 
