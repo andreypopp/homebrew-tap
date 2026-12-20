@@ -1,23 +1,23 @@
 class KoBin < Formula
   desc "Terminal multiplexer CLI and server (prebuilt binaries)"
   homepage "https://github.com/andreypopp/kido"
-  version "0.7.7"
+  version "0.7.8"
 
   on_macos do
     on_arm do
-      url "https://github.com/andreypopp/kido/releases/download/ko/0.7.7/ko-0.7.7-darwin-arm64.tar.gz"
-      sha256 "bde4414cbd14b289025b39750b7d50981e50e546023cb06bd6f44975babe2079"
+      url "https://github.com/andreypopp/kido/releases/download/ko/0.7.8/ko-0.7.8-darwin-arm64.tar.gz"
+      sha256 "830da8642a573df3c9eb2a9454edae60e0d1f1b221b31c62c57e23e79b66cb09"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/andreypopp/kido/releases/download/ko/0.7.7/ko-0.7.7-linux-arm64.tar.gz"
-      sha256 "d75001f9930eb57274c868d80ce01983a4a41527f3791b6d03658f128a46388e"
+      url "https://github.com/andreypopp/kido/releases/download/ko/0.7.8/ko-0.7.8-linux-arm64.tar.gz"
+      sha256 "02f8eccaf71aea82853b09969ac1d38bd6fb0c23df64c58d94bf6e7eec873d62"
     end
     on_intel do
-      url "https://github.com/andreypopp/kido/releases/download/ko/0.7.7/ko-0.7.7-linux-x86_64.tar.gz"
-      sha256 "302898ae9278d988eaa521cb27bdc45fedfa613e76e2411e6c975e5b5526642d"
+      url "https://github.com/andreypopp/kido/releases/download/ko/0.7.8/ko-0.7.8-linux-x86_64.tar.gz"
+      sha256 "482803118b74b55acb3df20e3084797feff8bae2acbc55e927bf0842a4f4ce33"
     end
   end
 
