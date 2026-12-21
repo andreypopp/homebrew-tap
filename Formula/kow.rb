@@ -3,9 +3,9 @@ class Kow < Formula
 
   desc "Manage a ko workspace server"
   homepage "https://github.com/andreypopp/kido"
-  url "https://github.com/andreypopp/kido/releases/download/kow/0.1.6/kow-0.1.6.tar.gz"
-  sha256 "3043e2dc42827e03467112dad786d7929226efc17320cf0e72df96b02dcb6b52"
-  version "0.1.6"
+  url "https://github.com/andreypopp/kido/releases/download/kow/0.1.7/kow-0.1.7.tar.gz"
+  sha256 "f025b47f2918686ebd1127dc21fe80de2d42fd78f57881e472109f40f1b6e31b"
+  version "0.1.7"
   depends_on "python"
   depends_on "opentofu"
 
