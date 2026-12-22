@@ -1,0 +1,38 @@
+name: claude-code
+
+on:
+  schedule:
+    - cron: "17 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: claude-code
+  cancel-in-progress: false
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Move the cask to the latest release
+        id: bump
+        run: echo "version=$(python3 .github/scripts/claude-code.py Casks/claude-code.rb)" >> "$GITHUB_OUTPUT"
+      - name: Download the macOS arm64 binary and check it
+        if: steps.bump.outputs.version != ''
+        run: |
+          v='${{ steps.bump.outputs.version }}'
+          curl -fsSL -o claude "https://downloads.claude.ai/claude-code-releases/$v/darwin-arm64/claude"
+          want=$(grep -o 'arm: *"[0-9a-f]*"' Casks/claude-code.rb | grep -o '[0-9a-f]\{64\}')
+          echo "$want  claude" | sha256sum -c -
+          rm claude
+      - name: Commit
+        if: steps.bump.outputs.version != ''
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -am "claude-code ${{ steps.bump.outputs.version }}"
+          git pull --rebase origin main
+          git push origin HEAD:main
