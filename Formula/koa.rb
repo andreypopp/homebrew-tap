@@ -1,14 +1,13 @@
 class Koa < Formula
   desc "Agent harness for ko"
   homepage "https://github.com/andreypopp/kido"
-  url "https://github.com/andreypopp/kido/releases/download/koa/0.7.18/koa-0.7.18.tar.gz"
-  sha256 "570510369656b9ca2185d2b6b29d9a128d8de7d0a0b4d84df9081dc0751d7d02"
-  version "0.7.18"
+  url "https://github.com/andreypopp/kido/releases/download/koa/0.8.0/koa-0.8.0.tar.gz"
+  sha256 "6533f6993ae9eaa42049818d19bd791b6c2846bd22520a00c76d879e6ee548aa"
+  version "0.8.0"
   depends_on "node"
-  depends_on "andreypopp/tap/pi-coding-agent"
 
   def install
-    prefix.install "bin", "share"
+    prefix.install "bin", "share", "node_modules"
   end
 
   def caveats
@@ -18,6 +17,6 @@ class Koa < Formula
   end
 
   test do
-    system bin/"koa", "--help", "--pi", "/nonexistent"
+    system bin/"koa", "--help"
   end
 end
