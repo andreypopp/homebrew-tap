@@ -1,23 +1,23 @@
 class Koapp < Formula
   desc "Build and run web apps in a ko pane"
   homepage "https://github.com/andreypopp/kido"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/andreypopp/kido/releases/download/koapp/0.1.0/koapp-0.1.0-darwin-arm64.tar.gz"
-      sha256 "45f14a53ebd775d7439c439a347d707e8ff1c5dbe5da6475795a7058f24d02b7"
+      url "https://github.com/andreypopp/kido/releases/download/koapp/0.1.1/koapp-0.1.1-darwin-arm64.tar.gz"
+      sha256 "92dc6f4eb947542e85ac890d6e17e5a49d0a9887a0d730ac8a64025c625b1a51"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/andreypopp/kido/releases/download/koapp/0.1.0/koapp-0.1.0-linux-arm64.tar.gz"
-      sha256 "404a22ddbbc4868c3c22ea0c937c78004a5570fd8e5180e4d251421f66d018b4"
+      url "https://github.com/andreypopp/kido/releases/download/koapp/0.1.1/koapp-0.1.1-linux-arm64.tar.gz"
+      sha256 "f97e94cbad237a1718c94205b2744a0e77516832772aed78a93a08bf4da8e7f3"
     end
     on_intel do
-      url "https://github.com/andreypopp/kido/releases/download/koapp/0.1.0/koapp-0.1.0-linux-x86_64.tar.gz"
-      sha256 "a0cd29a68f20668be8c6eaef71dd79fab500b2dc5a78a447d4cdf2e12ce2e1eb"
+      url "https://github.com/andreypopp/kido/releases/download/koapp/0.1.1/koapp-0.1.1-linux-x86_64.tar.gz"
+      sha256 "9ed5fd0901046d7f10bdb45466de49d4d45b43bb9a62107f3d365c177cdee55b"
     end
   end
 
