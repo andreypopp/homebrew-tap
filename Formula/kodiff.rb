@@ -1,9 +1,9 @@
 class Kodiff < Formula
   desc "Review page for a diff, in a ko pane"
   homepage "https://github.com/andreypopp/kido"
-  url "https://github.com/andreypopp/kido/releases/download/kodiff/0.1.4/kodiff-0.1.4.tar.gz"
-  sha256 "0c2da61f27923f8ea8326d4b0cead41c4ed8888a1760066ab7ef416e29556862"
-  version "0.1.4"
+  url "https://github.com/andreypopp/kido/releases/download/kodiff/0.1.5/kodiff-0.1.5.tar.gz"
+  sha256 "1265dc70c224e81de6258a1c7110a1da3c8c740046f47aed75c6f312a8c6d9b1"
+  version "0.1.5"
   depends_on "node"
 
   def install
