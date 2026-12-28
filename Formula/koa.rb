@@ -1,9 +1,9 @@
 class Koa < Formula
   desc "Agent harness for ko"
   homepage "https://github.com/andreypopp/kido"
-  url "https://github.com/andreypopp/kido/releases/download/koa/0.8.0/koa-0.8.0.tar.gz"
-  sha256 "6533f6993ae9eaa42049818d19bd791b6c2846bd22520a00c76d879e6ee548aa"
-  version "0.8.0"
+  url "https://github.com/andreypopp/kido/releases/download/koa/0.8.1/koa-0.8.1.tar.gz"
+  sha256 "83f74326a40facb7c240894110c77c256d2bb12bcf6d4da9ff455ca613c58ee9"
+  version "0.8.1"
   depends_on "node"
 
   def install
