@@ -1,23 +1,23 @@
 class Koapp < Formula
   desc "Build and run web apps in a ko pane"
   homepage "https://github.com/andreypopp/kido"
-  version "0.1.2"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/andreypopp/kido/releases/download/koapp/0.1.2/koapp-0.1.2-darwin-arm64.tar.gz"
-      sha256 "ee3c98751ae4272a543dcf16db8ad653192c2d169d552ff8ef91bda69f8ad935"
+      url "https://github.com/andreypopp/kido/releases/download/koapp/0.2.0/koapp-0.2.0-darwin-arm64.tar.gz"
+      sha256 "6beb98a59278d6e28a678efc01284b5ea87f17efc19a585bac3d669ef59fac6b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/andreypopp/kido/releases/download/koapp/0.1.2/koapp-0.1.2-linux-arm64.tar.gz"
-      sha256 "ce2ee01583f4d601c34f403639c0ae137837ffbe9fec9178a6c3e5fe18cc3d38"
+      url "https://github.com/andreypopp/kido/releases/download/koapp/0.2.0/koapp-0.2.0-linux-arm64.tar.gz"
+      sha256 "5c93a8eea5c4a90e2c259cd91942ed0e203efde4617c285445339970b1bece33"
     end
     on_intel do
-      url "https://github.com/andreypopp/kido/releases/download/koapp/0.1.2/koapp-0.1.2-linux-x86_64.tar.gz"
-      sha256 "6b762a96d4b7d1ff2ad423131b9d27384b3ae66c8cef1bc1f8202a82f1b402f3"
+      url "https://github.com/andreypopp/kido/releases/download/koapp/0.2.0/koapp-0.2.0-linux-x86_64.tar.gz"
+      sha256 "09815f7fcb61659f22b7b7969b72fefd99c501287c8d9516445a6cce6598442a"
     end
   end
 
@@ -27,7 +27,14 @@ class Koapp < Formula
     prefix.install "bin", "share"
   end
 
+  def caveats
+    <<~EOS
+      koapp dashboard runs in a pane of ko, from Kido.app or the ko or ko-bin formula.
+    EOS
+  end
+
   test do
     system bin/"koapp", "--version"
+    assert_match "usage: koapp-broker", shell_output("#{share}/koapp/app/bin/koapp-broker 2>&1", 124)
   end
 end
